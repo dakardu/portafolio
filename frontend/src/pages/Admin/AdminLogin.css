@@ -1,0 +1,138 @@
+.admin-login-page {
+	min-height: calc(100vh - 200px);
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	padding-top: 180px;
+}
+
+.admin-login-card {
+	width: 100%;
+	max-width: 420px;
+	padding: 40px;
+	background-color: #2a213d;
+	border: 1px solid #4a3868;
+	border-radius: 12px;
+}
+
+.admin-login-card h1 {
+	margin: 0 0 30px;
+	text-align: center;
+	/*color: #d0d0d0;*/
+}
+
+.form-group {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 20px;
+}
+
+.form-group label {
+	margin-bottom: 8px;
+	color: #dddddd;
+}
+
+.form-group input {
+	padding: 12px;
+	border: 1px solid #4a3868;
+	border-radius: 6px;
+	background-color: #1d172b;
+	color: #ffffff;
+	font: inherit;
+}
+
+.form-group input:focus {
+	outline: none;
+	border-color: #a855f7;
+}
+
+.admin-login-card button {
+	width: 100%;
+	padding: 12px;
+	border: none;
+	border-radius: 6px;
+	background-color: #6d3fc2;
+	color: white;
+	font: inherit;
+	cursor: pointer;
+}
+
+.admin-login-card button:hover {
+	background-color: #7c4dce;
+}
+
+/* Mensajes de error del inicio de sesión */
+.admin-login-error {
+	margin: 0 0 18px;
+	padding: 12px;
+	border: 1px solid rgb(248 113 113 / 35%);
+	border-radius: 6px;
+	background-color: rgb(239 68 68 / 10%);
+	color: #ffb4b4;
+	font-size: 0.9rem;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.admin-login-card button:disabled {
+	opacity: 0.7;
+	cursor: wait;
+}
+
+.admin-login-card button:focus-visible {
+	outline: 2px solid #c4a5ff;
+	outline-offset: 3px;
+}
+
+/* Responsive: tablets */
+@media (max-width: 768px) {
+	.admin-login-page {
+		min-height: calc(100vh - 160px);
+		padding: 120px 24px 40px;
+		align-items: flex-start;
+	}
+
+	.admin-login-card {
+		max-width: 420px;
+		padding: 32px;
+	}
+}
+
+/* Responsive: móviles */
+@media (max-width: 520px) {
+	.admin-login-page {
+		min-height: calc(100vh - 140px);
+		padding: 80px 16px 32px;
+	}
+
+	.admin-login-card {
+		width: 100%;
+		max-width: none;
+		padding: 24px 20px;
+		box-sizing: border-box;
+	}
+
+	.admin-login-card h1 {
+		font-size: 1.6rem;
+		margin-bottom: 24px;
+	}
+
+	.form-group {
+		margin-bottom: 18px;
+	}
+
+	.form-group input {
+		width: 100%;
+		box-sizing: border-box;
+		font-size: 16px;
+	}
+
+	.admin-login-card button {
+		min-height: 44px;
+	}
+
+	.admin-login-error {
+		font-size: 0.85rem;
+		padding: 10px;
+	}
+}

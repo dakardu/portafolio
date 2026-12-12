@@ -1,0 +1,116 @@
+.projects-page {
+	width: 100%;
+	padding: 5rem 1.25rem 2rem;
+	box-sizing: border-box;
+}
+
+.projects-intro {
+	max-width: 1600px;
+	margin: 0 auto 3rem;
+	padding: 1rem 0 2rem;
+	border: none;
+	border-bottom: 1px solid rgb(192 132 252 / 20%);
+	background: transparent;
+}
+
+.projects-intro h1 {
+	margin: 0 0 1.25rem;
+	color: #c084fc;
+	font-size: 1.8rem;
+}
+
+.projects-intro h2 {
+	margin: 0 0 1.25rem;
+	color: #f3e8ff;
+	font-size: 1.35rem;
+	font-weight: 500;
+}
+
+.projects-intro p {
+	margin: 0 0 1rem;
+	color: #e5e0eb;
+	font-size: 1.05rem;
+	line-height: 1.6;
+}
+
+.projects-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+}
+
+.projects-tags span {
+	padding: 0.3rem 0.65rem;
+	border-radius: 20px;
+	background: #261735;
+	color: #c084fc;
+	font-size: 0.9rem;
+}
+
+/* ========================================
+   RESPONSIVE - TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+	.projects-page {
+		padding: 1.5rem 1rem;
+	}
+
+	.projects-intro {
+		margin-bottom: 2rem;
+		padding: 1.25rem;
+	}
+
+	.projects-intro h1 {
+		font-size: 1.6rem;
+	}
+
+	.projects-intro h2 {
+		font-size: 1.2rem;
+	}
+
+	.projects-intro p {
+		font-size: 1rem;
+	}
+}
+
+/* ========================================
+   RESPONSIVE - MÓVILES
+======================================== */
+
+@media (max-width: 520px) {
+	.projects-page {
+		padding: 1rem 0.5rem;
+	}
+
+	.projects-intro {
+		margin-bottom: 1.5rem;
+		padding: 1rem;
+		border-radius: 12px;
+	}
+
+	.projects-intro h1 {
+		font-size: 1.4rem;
+		margin-bottom: 1rem;
+	}
+
+	.projects-intro h2 {
+		font-size: 1.05rem;
+		line-height: 1.5;
+		margin-bottom: 1rem;
+	}
+
+	.projects-intro p {
+		font-size: 0.9rem;
+		line-height: 1.6;
+	}
+
+	.projects-tags {
+		gap: 0.5rem;
+	}
+
+	.projects-tags span {
+		font-size: 0.8rem;
+		padding: 0.25rem 0.55rem;
+	}
+}

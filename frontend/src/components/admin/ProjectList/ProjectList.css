@@ -1,0 +1,29 @@
+.project-list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 2rem;
+	margin-top: 2rem;
+}
+
+/* ========================================
+   RESPONSIVE - TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+	.project-list {
+		gap: 1.5rem;
+		margin-top: 1.5rem;
+	}
+}
+
+/* ========================================
+   RESPONSIVE - MÓVILES
+======================================== */
+
+@media (max-width: 520px) {
+	.project-list {
+		grid-template-columns: 1fr;
+		gap: 1rem;
+		margin-top: 1.25rem;
+	}
+}

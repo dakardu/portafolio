@@ -1,0 +1,337 @@
+/* ========================================
+   Editor de proyectos
+======================================== */
+
+.project-editor {
+	width: min(100% - 3rem, 1400px);
+	margin: 2.5rem auto;
+	padding: 2.5rem;
+	color: #f3eaff;
+	background: #1d152b;
+	border: 1px solid #493260;
+	border-radius: 14px;
+	box-sizing: border-box;
+}
+
+.project-editor-header {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+	margin-bottom: 2rem;
+}
+
+.project-editor h2 {
+	margin: 0;
+	color: #f3eaff;
+	font-size: 1.8rem;
+	line-height: 1.3;
+}
+
+.project-editor form {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.25rem;
+	align-items: start;
+}
+
+.project-editor .full-width {
+	grid-column: 1 / -1;
+}
+
+.project-editor .form-group {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	min-width: 0;
+}
+
+.project-editor label {
+	color: #d8b4fe;
+	font-size: 0.95rem;
+	font-weight: 600;
+}
+
+.project-editor input:not([type="checkbox"]),
+.project-editor textarea,
+.project-editor select {
+	width: 100%;
+	padding: 0.8rem 0.9rem;
+	color: #f3eaff;
+	background: #120d1d;
+	border: 1px solid #493260;
+	border-radius: 7px;
+	font: inherit;
+	box-sizing: border-box;
+	transition:
+		border-color 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.project-editor textarea {
+	min-height: 140px;
+	resize: vertical;
+	line-height: 1.6;
+}
+
+.project-editor select {
+	cursor: pointer;
+}
+
+.project-editor input:focus-visible,
+.project-editor textarea:focus-visible,
+.project-editor select:focus-visible {
+	outline: none;
+	border-color: #a855f7;
+	box-shadow: 0 0 0 3px rgb(168 85 247 / 20%);
+}
+
+.project-editor input[type="checkbox"] {
+	width: 17px;
+	height: 17px;
+	accent-color: #9333ea;
+	cursor: pointer;
+}
+
+.project-editor .form-group:has(input[type="checkbox"]) {
+	padding: 1rem;
+	background: #241a35;
+	border: 1px solid #493260;
+	border-radius: 9px;
+}
+
+.project-editor
+	.form-group:has(input[type="checkbox"])
+	> label:not(:first-child) {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	color: #f3eaff;
+	font-weight: 400;
+}
+
+.project-editor-actions {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	padding-top: 1rem;
+	border-top: 1px solid #493260;
+}
+
+.project-editor button {
+	padding: 0.7rem 1.1rem;
+	color: #f3eaff;
+	background: #322044;
+	border: 1px solid #7041a0;
+	border-radius: 7px;
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+	transition:
+		background 0.2s ease,
+		border-color 0.2s ease,
+		transform 0.2s ease;
+}
+
+.project-editor button:hover:not(:disabled) {
+	background: #49305f;
+	border-color: #a855f7;
+}
+
+.project-editor button:focus-visible {
+	outline: 2px solid #c084fc;
+	outline-offset: 3px;
+}
+
+.project-editor button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.project-editor .back-button {
+	color: #d8b4fe;
+	background: transparent;
+	border-color: #7041a0;
+}
+
+.project-editor .project-editor-actions button[type="submit"] {
+	background: #7c3aed;
+	border-color: #9333ea;
+}
+
+.project-editor
+	.project-editor-actions
+	button[type="submit"]:hover:not(:disabled) {
+	background: #9333ea;
+}
+
+.project-editor-error {
+	padding: 0.85rem 1rem;
+	color: #fecaca;
+	background: #3a1725;
+	border: 1px solid #9f354c;
+	border-radius: 7px;
+}
+
+/* ========================================
+   Tecnologías del proyecto
+======================================== */
+
+.project-editor .form-group:has(> .technology-item) {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.75rem;
+}
+
+.project-editor .form-group:has(> .technology-item) > label,
+.project-editor .form-group:has(> .technology-item) > button {
+	grid-column: 1 / -1;
+}
+
+.project-editor .technology-item:only-of-type {
+	grid-column: 1 / -1;
+}
+
+.technology-icon-selector {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.technology-icon-preview {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	color: #d8b4fe;
+	font-size: 0.8rem;
+}
+
+.icon-status {
+	font-size: 0.8rem;
+	color: #b8a9ca;
+}
+
+.icon-picker-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 1000;
+	display: grid;
+	place-items: center;
+	padding: 1rem;
+	background: rgb(0 0 0 / 70%);
+}
+
+.icon-picker-modal {
+	width: min(700px, 100%);
+	max-height: 80vh;
+	overflow-y: auto;
+	padding: 1.5rem;
+	background: #241937;
+	border: 1px solid #7041a0;
+	border-radius: 12px;
+}
+
+.icon-picker-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+.icon-picker-header h3 {
+	margin: 0;
+	color: #d8b4fe;
+}
+
+.icon-picker-modal input {
+	width: 100%;
+	margin-bottom: 1rem;
+}
+
+.icon-picker-results {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+	gap: 0.6rem;
+	margin-top: 1rem;
+}
+
+.icon-picker-result {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.8rem 0.4rem !important;
+	overflow-wrap: anywhere;
+	font-size: 0.75rem !important;
+}
+
+.icon-picker-error {
+	color: #fecaca;
+}
+
+.project-editor-breadcrumb {
+	width: min(calc(100% - 3rem), 1400px);
+	margin: 2rem auto 0;
+	box-sizing: border-box;
+}
+
+/* ========================================
+   RESPONSIVE - TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+	.project-editor {
+		width: calc(100% - 2rem);
+		padding: 1.75rem;
+	}
+
+	.project-editor form {
+		gap: 1rem;
+	}
+}
+
+/* ========================================
+   RESPONSIVE - MÓVILES
+======================================== */
+
+@media (max-width: 520px) {
+	.project-editor {
+		width: calc(100% - 1rem);
+		margin: 1rem auto;
+		padding: 1rem;
+		border-radius: 10px;
+	}
+
+	.project-editor-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+
+	.project-editor h2 {
+		font-size: 1.5rem;
+	}
+
+	.project-editor-actions {
+		flex-direction: column-reverse;
+	}
+
+	.project-editor-actions button {
+		width: 100%;
+	}
+
+	.project-editor form {
+		grid-template-columns: 1fr;
+	}
+
+	.project-editor .form-group:has(> .technology-item) {
+		grid-template-columns: 1fr;
+	}
+}

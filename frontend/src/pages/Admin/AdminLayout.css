@@ -1,0 +1,91 @@
+.admin-layout {
+	min-height: calc(100vh - 80px);
+}
+
+.admin-toolbar {
+	max-width: 1100px;
+	margin: 5rem auto 2.5rem;
+	padding: 1rem 1.5rem;
+
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	background: rgba(39, 29, 57, 0.75);
+	border: 1px solid #4b3768;
+	border-radius: 10px;
+}
+
+.admin-toolbar h1 {
+	margin: 0;
+	font-size: 1.5rem;
+	font-weight: 500;
+	color: #f1eaff;
+}
+
+.admin-user {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.admin-username {
+	color: #c084fc;
+	font-size: 0.95rem;
+}
+
+.admin-content {
+	width: 100%;
+}
+
+/* ========================================
+   RESPONSIVE - TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+	.admin-toolbar {
+		width: calc(100% - 2rem);
+		margin: 2rem auto;
+		padding: 1rem;
+		gap: 1rem;
+	}
+
+	.admin-toolbar h1 {
+		font-size: 1.3rem;
+	}
+
+	.admin-user {
+		gap: 0.75rem;
+	}
+}
+
+/* ========================================
+   RESPONSIVE - MÓVILES
+======================================== */
+
+@media (max-width: 520px) {
+	.admin-toolbar {
+		width: calc(100% - 1rem);
+		margin: 1rem auto;
+		padding: 0.85rem;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0.85rem;
+	}
+
+	.admin-toolbar h1 {
+		font-size: 1.15rem;
+		text-align: center;
+	}
+
+	.admin-user {
+		width: 100%;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+
+	.admin-username {
+		font-size: 0.85rem;
+		overflow-wrap: anywhere;
+	}
+}

@@ -1,0 +1,651 @@
+/* ========================================
+   PROJECT DETAILS
+======================================== */
+
+.project-details-page {
+	width: 100%;
+	min-height: 70vh;
+	padding: 5rem 1.5rem;
+	box-sizing: border-box;
+	color: #eee7f5;
+}
+
+.project-details-container {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+/* ========================================
+   NAVEGACIÓN
+======================================== */
+
+.project-details-back {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin-bottom: 2rem;
+	padding: 0.65rem 1.1rem;
+	border: 1px solid #7041a0;
+	border-radius: 8px;
+	background: #241937;
+	color: #c48cff;
+	font-weight: 600;
+	text-decoration: none;
+	transition: all 0.2s ease;
+}
+
+.project-details-back:hover {
+	border-color: #a879ff;
+	background: #37254f;
+	color: #ffffff;
+	transform: translateX(-3px);
+}
+
+/* ========================================
+   CABECERA
+======================================== */
+
+.project-details-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 1.5rem;
+	margin-bottom: 2rem;
+}
+
+.project-details-eyebrow {
+	color: #c48cff;
+	font-size: 0.85rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+}
+
+.project-details-header h1 {
+	margin: 0.5rem 0;
+	color: #c48cff;
+	font-size: 2.4rem;
+	line-height: 1.25;
+	overflow-wrap: anywhere;
+}
+
+.project-details-subtitle {
+	margin: 0;
+	color: #bda9d2;
+	font-size: 1.1rem;
+	line-height: 1.6;
+}
+
+/* ========================================
+   CARRUSEL MULTIMEDIA
+======================================== */
+
+.project-details-carousel {
+	width: 100%;
+	margin-bottom: 2rem;
+	overflow: hidden;
+	border: 1px solid #503873;
+	border-radius: 14px;
+	background: #241937;
+}
+
+.project-details-carousel-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 1.1rem 1.4rem;
+}
+
+.project-details-carousel-header h2 {
+	margin: 0;
+	color: #c48cff;
+	font-size: 1.25rem;
+}
+
+.project-details-carousel-header > span {
+	flex-shrink: 0;
+	color: #bda9d2;
+	font-size: 0.9rem;
+}
+
+.project-details-carousel-stage {
+	position: relative;
+	display: flex;
+	width: 100%;
+	min-height: 220px;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	background: #100b19;
+}
+
+.project-details-carousel-media {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-height: 650px;
+	object-fit: contain;
+}
+
+.project-details-carousel-arrow {
+	position: absolute;
+	top: 50%;
+	display: flex;
+	width: 44px;
+	height: 44px;
+	align-items: center;
+	justify-content: center;
+	transform: translateY(-50%);
+	border: 1px solid rgba(255, 255, 255, 0.25);
+	border-radius: 50%;
+	background: rgba(20, 12, 30, 0.8);
+	color: #ffffff;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.project-details-carousel-arrow:hover {
+	background: #793be8;
+}
+
+.project-details-carousel-arrow svg {
+	font-size: 1.8rem;
+}
+
+.project-details-carousel-arrow.previous {
+	left: 1rem;
+}
+
+.project-details-carousel-arrow.next {
+	right: 1rem;
+}
+
+.project-details-carousel-info {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 1rem 1.4rem;
+}
+
+.project-details-carousel-type {
+	color: #c48cff;
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+}
+
+.project-details-carousel-info h3 {
+	margin: 0.35rem 0;
+	color: #eee7f5;
+	font-size: 1.1rem;
+}
+
+.project-details-carousel-paused {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 0.4rem;
+	color: #c48cff;
+	font-size: 0.8rem;
+}
+
+.project-details-carousel-paused svg {
+	font-size: 1.2rem;
+}
+
+.project-details-carousel-indicators {
+	display: flex;
+	justify-content: center;
+	gap: 0.55rem;
+	padding: 0 1rem 1.1rem;
+}
+
+.project-details-carousel-indicators button {
+	width: 9px;
+	height: 9px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #59436d;
+	cursor: pointer;
+	transition:
+		width 0.2s ease,
+		background 0.2s ease;
+}
+
+.project-details-carousel-indicators button.active {
+	width: 26px;
+	border-radius: 8px;
+	background: #c48cff;
+}
+
+/* ========================================
+   SECCIONES GENERALES
+======================================== */
+
+.project-details-section {
+	margin-bottom: 2rem;
+	padding: 1.75rem;
+	border: 1px solid #503873;
+	border-radius: 12px;
+	background: #241937;
+}
+
+.project-details-section h2 {
+	margin: 0 0 1.25rem;
+	color: #c48cff;
+	font-size: 1.45rem;
+	text-align: center;
+}
+
+.project-details-section p {
+	color: #d8cce5;
+	font-size: 1rem;
+	line-height: 1.8;
+	white-space: pre-line;
+}
+
+/* ========================================
+   ARQUITECTURA DE LA SOLUCIÓN
+======================================== */
+
+.project-details-pattern {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 1rem;
+	padding: 1rem;
+	border: 1px solid #503873;
+	border-radius: 8px;
+	background: #302244;
+}
+
+.project-details-pattern strong {
+	color: #c48cff;
+}
+
+.project-details-pattern span {
+	color: #eee7f5;
+}
+
+.project-details-architecture-description p {
+	margin: 0 0 1rem;
+}
+
+.project-details-architecture-description p:last-child {
+	margin-bottom: 0;
+}
+
+.project-details-architecture-highlights {
+	margin-top: 1.5rem;
+}
+
+.project-details-architecture-highlights h3 {
+	margin: 0 0 1rem;
+	color: #c48cff;
+	font-size: 1.1rem;
+}
+
+/* ========================================
+   ASPECTOS DESTACADOS
+======================================== */
+
+.project-details-highlights {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.project-details-highlights li {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.75rem;
+	padding: 1rem;
+	border: 1px solid #503873;
+	border-radius: 8px;
+	background: #302244;
+	color: #e0d2f0;
+	line-height: 1.6;
+}
+
+.project-details-highlights svg {
+	flex-shrink: 0;
+	margin-top: 0.15rem;
+	color: #c48cff;
+	font-size: 1.2rem;
+}
+
+/* ========================================
+   TECNOLOGÍAS
+======================================== */
+
+.project-details-technologies {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+}
+
+.project-details-technology {
+	display: flex;
+	min-width: 110px;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.6rem;
+	padding: 1rem;
+	border: 1px solid #503873;
+	border-radius: 10px;
+	background: #302244;
+	color: #e0d2f0;
+}
+
+.project-details-technology svg {
+	opacity: 1;
+	filter: brightness(1.15) saturate(1.15);
+	transition:
+		transform 0.2s ease,
+		filter 0.2s ease;
+}
+
+.project-details-technology:hover svg {
+	transform: scale(1.12);
+	filter: brightness(1.25) saturate(1.2);
+}
+
+.project-details-technology strong {
+	font-size: 0.9rem;
+	text-align: center;
+}
+
+/* ========================================
+   REPOSITORIO GITHUB
+======================================== */
+
+.project-details-github {
+	display: flex;
+	justify-content: center;
+	margin: 2.5rem 0;
+}
+
+.project-details-github a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.65rem;
+	padding: 0.85rem 1.5rem;
+	border: 1px solid #7041a0;
+	border-radius: 8px;
+	background: #793be8;
+	color: #ffffff;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background 0.2s ease;
+}
+
+.project-details-github a:hover {
+	background: #9257f0;
+}
+
+/* ========================================
+   MENSAJES DE ESTADO
+======================================== */
+
+.project-details-message {
+	max-width: 700px;
+	margin: 4rem auto;
+	padding: 2rem;
+	border: 1px solid #503873;
+	border-radius: 12px;
+	background: #241937;
+	color: #eee7f5;
+	text-align: center;
+	line-height: 1.7;
+}
+
+.project-details-message .project-details-back {
+	margin: 1rem 0 0;
+}
+
+/* ========================================
+   RESPONSIVE - TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+	.project-details-page {
+		padding: 2rem 1.25rem;
+	}
+
+	.project-details-container {
+		max-width: 100%;
+	}
+
+	.project-details-header {
+		gap: 1rem;
+	}
+
+	.project-details-header h1 {
+		font-size: 2rem;
+	}
+
+	.project-details-subtitle {
+		font-size: 1rem;
+	}
+
+	.project-details-section {
+		padding: 1.4rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.project-details-section h2 {
+		font-size: 1.3rem;
+	}
+
+	.project-details-carousel-media {
+		max-height: 500px;
+	}
+
+	.project-details-carousel-info {
+		align-items: flex-start;
+		flex-wrap: wrap;
+	}
+
+	.project-details-carousel-header {
+		padding: 1rem;
+	}
+
+	.project-details-carousel-arrow {
+		width: 40px;
+		height: 40px;
+	}
+
+	.project-details-pattern {
+		align-items: flex-start;
+	}
+
+	.project-details-videos {
+		min-width: 0;
+	}
+}
+
+/* ========================================
+   RESPONSIVE - MÓVILES
+======================================== */
+
+@media (max-width: 520px) {
+	.project-details-page {
+		padding: 1.25rem 0.75rem;
+	}
+
+	.project-details-back {
+		margin-bottom: 1.25rem;
+		font-size: 0.9rem;
+	}
+
+	.project-details-header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.65rem;
+		margin-bottom: 1.25rem;
+	}
+
+	.project-details-eyebrow {
+		font-size: 0.75rem;
+	}
+
+	.project-details-header h1 {
+		font-size: 1.45rem;
+		line-height: 1.3;
+		overflow-wrap: anywhere;
+	}
+
+	.project-details-subtitle {
+		font-size: 0.9rem;
+	}
+
+	.project-details-status {
+		font-size: 0.8rem;
+	}
+
+	.project-details-section {
+		padding: 1rem;
+		margin-bottom: 1rem;
+	}
+
+	.project-details-section h2 {
+		margin-bottom: 0.9rem;
+		font-size: 1.15rem;
+	}
+
+	.project-details-section p {
+		font-size: 0.9rem;
+		line-height: 1.7;
+		overflow-wrap: anywhere;
+	}
+
+	.project-details-pattern {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.5rem;
+		padding: 0.85rem;
+		overflow-wrap: anywhere;
+	}
+
+	.project-details-highlights {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0.75rem;
+	}
+
+	.project-details-highlights li {
+		padding: 0.85rem;
+		font-size: 0.9rem;
+	}
+
+	.project-details-technologies {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.65rem;
+	}
+
+	.project-details-technology {
+		min-width: 0;
+		padding: 0.85rem 0.4rem;
+		gap: 0.5rem;
+	}
+
+	.project-details-technology svg {
+		width: 30px;
+		height: 30px;
+	}
+
+	.project-details-technology strong {
+		font-size: 0.8rem;
+		overflow-wrap: anywhere;
+	}
+
+	.project-details-github {
+		margin: 1.5rem 0;
+	}
+
+	.project-details-github a {
+		width: 100%;
+		max-width: 100%;
+		box-sizing: border-box;
+		padding: 0.85rem 1rem;
+		font-size: 0.85rem;
+		overflow-wrap: anywhere;
+	}
+
+	.project-details-message {
+		margin: 2rem auto;
+		padding: 1.25rem;
+		font-size: 0.9rem;
+	}
+
+	/* Carrusel */
+
+	.project-details-carousel {
+		margin-bottom: 1.5rem;
+	}
+
+	.project-details-carousel-header {
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		padding: 0.9rem 1rem;
+	}
+
+	.project-details-carousel-header h2 {
+		font-size: 1.05rem;
+	}
+
+	.project-details-carousel-stage {
+		min-height: 180px;
+	}
+
+	.project-details-carousel-media {
+		max-height: none;
+	}
+
+	.project-details-carousel-arrow {
+		width: 34px;
+		height: 34px;
+	}
+
+	.project-details-carousel-arrow.previous {
+		left: 0.5rem;
+	}
+
+	.project-details-carousel-arrow.next {
+		right: 0.5rem;
+	}
+
+	.project-details-carousel-arrow svg {
+		font-size: 1.4rem;
+	}
+
+	.project-details-carousel-info {
+		min-width: 0;
+		flex-direction: column;
+		padding: 0.9rem 1rem;
+	}
+
+	.project-details-carousel-info h3 {
+		font-size: 1rem;
+	}
+
+	.project-details-carousel-paused {
+		font-size: 0.75rem;
+	}
+
+	.project-details-carousel-indicators {
+		padding-bottom: 0.9rem;
+	}
+}

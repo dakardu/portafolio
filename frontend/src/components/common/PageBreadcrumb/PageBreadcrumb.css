@@ -1,0 +1,29 @@
+.page-breadcrumb {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+	margin-bottom: 1.25rem;
+	color: #c4b5d4;
+	font-size: 0.9rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.page-breadcrumb-separator {
+	margin-right: 0.5rem;
+	color: #c4b5d4;
+}
+
+@media (max-width: 768px) {
+	.page-breadcrumb {
+		font-size: 0.85rem;
+	}
+}
+
+@media (max-width: 520px) {
+	.page-breadcrumb {
+		margin-bottom: 1rem;
+		font-size: 0.8rem;
+	}
+}
