@@ -55,25 +55,34 @@ jobs:
           host: ${{ secrets.OCI_HOST }}
           username: ${{ secrets.OCI_USER }}
           key: ${{ secrets.OCI_SSH_KEY }}
-          source: "docker-compose.yml,backend/.env"
+          source: "docker-compose.yml"
           target: "/opt/portafolio"
 
       - name: Deploy
         uses: appleboy/ssh-action@v1.2.0
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+          GHCR_PAT: ${{ secrets.GHCR_PAT }}
         with:
           host: ${{ secrets.OCI_HOST }}
           username: ${{ secrets.OCI_USER }}
           key: ${{ secrets.OCI_SSH_KEY }}
+          envs: ENV_FILE,GHCR_PAT
           script: |
-            cd /opt/portafolio
+            set -e
 
-            echo "${{ secrets.GHCR_PAT }}" | docker login ghcr.io \
-            -u ${{ github.actor }} \
-            --password-stdin
+            cd /opt/portafolio
 
             mkdir -p backend
 
-            printf '%s' "${{ secrets.ENV_FILE }}" > backend/.env
+            printf '%s' "$ENV_FILE" > backend/.env
+            chmod 600 backend/.env
 
-              docker compose pull
-              docker compose up -d
+            echo "$GHCR_PAT" | docker login ghcr.io \
+              -u ${{ github.actor }} \
+              --password-stdin
+
+            docker compose pull
+            docker compose up -d --remove-orphans
+
+            docker image prune -f
